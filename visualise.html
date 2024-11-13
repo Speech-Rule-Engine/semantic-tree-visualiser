@@ -10,11 +10,12 @@
   <script src="https://cdn.jsdelivr.net/npm/speech-rule-engine"></script>
   <script>
     MathJax = {
-      loader: {load: ['[tex]/cases', '[tex]/empheq', '[tex]/mathtools']},
-      tex: {packages: {'[+]': ['cases', 'empheq', 'mathtools']}}
-    };
+      loader: {load: ['[tex]/cases', '[tex]/empheq', '[tex]/mathtools', ]},
+      tex: {packages: {'[+]': ['cases', 'empheq', 'mathtools']}},
+      mml: {allowHtmlInTokenNodes: true},
+  };
   </script>
-  <script id="MathJax-script" async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+  <script id="MathJax-script" async src="https://cdn.jsdelivr.net/npm/mathjax@4.0.0-beta.7/tex-mml-chtml.js"></script>
   <script type="text/javascript" src="lib/visualise.js"></script>
   <script type="text/javascript">
     streeVis.config.expanded = true;
