@@ -11,17 +11,17 @@
   <script type="text/javascript">
     streeVis.config.expanded = true;
   </script>
-  <script src="node_modules/speech-rule-engine/lib/sre.js"></script>
   <script>
     MathJax = {
       paths: {sre: "node_modules/speech-rule-engine/lib/mathmaps/"},
-      loader: {load: ['[tex]/cases', '[tex]/empheq', '[tex]/mathtools']},
-      tex: {packages: {'[+]': ['cases', 'empheq', 'mathtools']}},
+      loader: {load: ['[tex]/cases', '[tex]/empheq', '[tex]/mathtools', '[tex]/bussproofs']},
+      tex: {packages: {'[+]': ['cases', 'empheq', 'mathtools', 'bussproofs']}},
       mml: {allowHtmlInTokenNodes: true},
     };
   </script>
-  <script type="text/x-sre-config">{json: "../speech-rule-engine/lib/mathmaps"} </script>
   <script id="MathJax-script" async src="node_modules/mathjax/tex-mml-chtml.js"></script>
+  <script type="text/x-sre-config">{"json": "../speech-rule-engine/lib/mathmaps"} </script>
+  <script src="node_modules/speech-rule-engine/lib/sre.js"></script>
 </head>
   <body>
     <header>
@@ -52,6 +52,9 @@
           </div>
           <div class="controls" id="display-controls">
             <div class="header"><span>Display</span></div>
+            <div>
+              <input checked align="right" type="checkbox" id="content" value="content"><label for="content">Content</label></input>
+            </div>
             <div>
               <input checked align="right" type="checkbox" id="display" value="display"><label for="display">Display</label></input>
             </div>

@@ -10,8 +10,8 @@
   <script src="https://cdn.jsdelivr.net/npm/speech-rule-engine"></script>
   <script>
     MathJax = {
-      loader: {load: ['[tex]/cases', '[tex]/empheq', '[tex]/mathtools', ]},
-      tex: {packages: {'[+]': ['cases', 'empheq', 'mathtools']}},
+      loader: {load: ['[tex]/cases', '[tex]/empheq', '[tex]/mathtools', '[tex]/bussproofs']},
+      tex: {packages: {'[+]': ['cases', 'empheq', 'mathtools', 'bussproofs']}},
       mml: {allowHtmlInTokenNodes: true},
   };
   </script>
@@ -50,6 +50,9 @@
           </div>
           <div class="controls" id="display-controls">
             <div class="header"><span>Display</span></div>
+            <div>
+              <input checked align="right" type="checkbox" id="content" value="content"><label for="content">Content</label></input>
+            </div>
             <div>
               <input checked align="right" type="checkbox" id="display" value="display"><label for="display">Display</label></input>
             </div>
