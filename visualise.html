@@ -15,7 +15,7 @@
       mml: {allowHtmlInTokenNodes: true},
   };
   </script>
-  <script id="MathJax-script" async src="https://cdn.jsdelivr.net/npm/mathjax@4.0.0-beta.7/tex-mml-chtml.js"></script>
+  <script id="MathJax-script" async src="https://cdn.jsdelivr.net/npm/mathjax@latest/tex-mml-chtml.js"></script>
   <script type="text/javascript" src="lib/visualise.js"></script>
   <script type="text/javascript">
     streeVis.config.expanded = true;
@@ -41,7 +41,10 @@
             </div>
             <div id="buttons">
               <div>
-
+                <input id="load local" type="button" value="Load Local SRE" onclick="streeVis.loadLocalLibrary()"></input>
+              </div>
+              <div>
+                <input id="keep" type="button" value="Clear" onclick="streeVis.clear()"></input>
               </div>
               <div>
                 <input id="keep" type="button" value="Keep" onclick="streeVis.keep()"></input>
