@@ -4,7 +4,8 @@
   "description": "Visualiser for semantic tree generated in SRE.",
   "directories": {},
   "scripts": {
-    "postinstall": "ln -s .. node_modules; rm index.html; ln -s visualise-local.html index.html",
+    "postinstall-old": "ln -s .. node_modules; rm index.html; ln -s visualise-local.html index.html",
+    "postinstall": "rm index.html; ln -s visualise-local.html index.html",
     "clean": "rm index.html; ln -s visualise.html index.html"
   },
   "maintainers": [
@@ -26,9 +27,9 @@
   ],
   "homepage": "https://github.com/speech-rule-engine/semantic-tree-visualiser",
   "dependencies": {
-    "d3": ">=6.0.0",
-    "mathjax": "^3.2.2",
-    "speech-rule-engine": ">=4.0.7"
+    "d3": "^7.9.0",
+    "mathjax": "4.1.3",
+    "speech-rule-engine": "5.0.0-rc.4"
   },
   "files": [
     "index.html",

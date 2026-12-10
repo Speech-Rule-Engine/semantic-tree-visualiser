@@ -10,11 +10,12 @@
   <script src="https://cdn.jsdelivr.net/npm/speech-rule-engine"></script>
   <script>
     MathJax = {
-      loader: {load: ['[tex]/cases', '[tex]/empheq', '[tex]/mathtools']},
-      tex: {packages: {'[+]': ['cases', 'empheq', 'mathtools']}}
-    };
+      loader: {load: ['[tex]/cases', '[tex]/empheq', '[tex]/mathtools', '[tex]/bussproofs']},
+      tex: {packages: {'[+]': ['cases', 'empheq', 'mathtools', 'bussproofs']}},
+      mml: {allowHtmlInTokenNodes: true},
+  };
   </script>
-  <script id="MathJax-script" async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+  <script id="MathJax-script" async src="https://cdn.jsdelivr.net/npm/mathjax@latest/tex-mml-chtml.js"></script>
   <script type="text/javascript" src="lib/visualise.js"></script>
   <script type="text/javascript">
     streeVis.config.expanded = true;
@@ -40,7 +41,10 @@
             </div>
             <div id="buttons">
               <div>
-
+                <input id="load local" type="button" value="Load Local SRE" onclick="streeVis.loadLocalLibrary()"></input>
+              </div>
+              <div>
+                <input id="keep" type="button" value="Clear" onclick="streeVis.clear()"></input>
               </div>
               <div>
                 <input id="keep" type="button" value="Keep" onclick="streeVis.keep()"></input>
@@ -49,6 +53,9 @@
           </div>
           <div class="controls" id="display-controls">
             <div class="header"><span>Display</span></div>
+            <div>
+              <input checked align="right" type="checkbox" id="content" value="content"><label for="content">Content</label></input>
+            </div>
             <div>
               <input checked align="right" type="checkbox" id="display" value="display"><label for="display">Display</label></input>
             </div>
